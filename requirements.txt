@@ -1,0 +1,11 @@
+# =============================================================================
+# requirements.txt
+# Descarga y Procesamiento de Landsat 8 C2 L1 (Reflectancia TOA)
+# Versión: v1.0.0-validation
+# =============================================================================
+# Nota: google-colab no se instala vía pip (es el entorno nativo de Colab).
+# Si ejecutas fuera de Colab, omite google-colab y monta Drive manualmente.
+# =============================================================================
+
+earthengine-api>=0.1.370
+geemap>=0.30.0
